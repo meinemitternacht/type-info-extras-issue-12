@@ -1,0 +1,10 @@
+{
+    "autoload": {
+        "psr-4": {
+            "FooProduct\\": "src/"
+        }
+    },
+    "require": {
+        "zircote/swagger-php": "^6.0"
+    }
+}
